@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Regal Rides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Luxurious+Roman&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h2>Regal Rides</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#booking">Booking</a>
+        <a href="#policies">Policies</a>
+    </nav>
+</header>
+<section class="hero" id="home">
+    <p>WEDDINGS & LUXURY CHAUFFEUR HIRE</p>
+    <h1>Arrive in a Classic.</h1>
+    <p>Vintage wedding cars and luxury chauffeur services for your special moments.</p>
+    <a href="#fleet" class="btn">Explore Our Fleet</a>
+</section>
+<section id="fleet">
+    <h1>Our Fleet</h1>
+    <p>Choose your favourite luxury car.</p>
+
+    <div class="filters">
+        <button onclick="filterCars('all')">All Cars</button>
+        <button onclick="filterCars('vintage')">Vintage</button>
+        <button onclick="filterCars('sedan')">Sedans</button>
+        <button onclick="filterCars('suv')">SUVs</button>
+        <button onclick="filterCars('limo')">Limousines</button>
+    </div>
+    <div class="grid">
+        <div class="car" data-cat="vintage">
+            <img class="main" src="images/silver-wraith-1.jpg">
+            <div class="thumbs">
+                <img src="images/silver-wraith-1.jpg">
+                <img src="images/silver-wraith-2.jpg">
+                <img src="images/silver-wraith-3.jpg">
+            </div>
+            <h2>Rolls-Royce Silver Wraith</h2>
+            <p>1955 Vintage Classic | 4 Passengers</p>
+            <h3>₹4,500 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="silver-wraith">Book Now</a>
+        </div>
+        <div class="car" data-cat="vintage">
+            <img class="main" src="images/ambassador-classic-1.jpg">
+            <div class="thumbs">
+                <img src="images/ambassador-classic-1.jpg">
+                <img src="images/ambassador-classic-2.jpg">
+                <img src="images/ambassador-classic-3.jpg">
+            </div>
+            <h2>Ambassador Classic</h2>
+            <p>1962 Vintage Classic | 4 Passengers</p>
+            <h3>₹2,800 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="ambassador-classic">Book Now</a>
+        </div>
+        <div class="car" data-cat="vintage">
+            <img class="main" src="images/buick-roadmaster-1.jpg">
+            <div class="thumbs">
+                <img src="images/buick-roadmaster-1.jpg">
+                <img src="images/buick-roadmaster-2.jpg">
+                <img src="images/buick-roadmaster-3.jpg">
+            </div>
+            <h2>Buick Roadmaster</h2>
+            <p>1948 Vintage Classic | 5 Passengers</p>
+            <h3>₹3,900 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="buick-roadmaster">Book Now</a>
+        </div>
+        <div class="car" data-cat="sedan">
+            <img class="main" src="images/mercedes-s-class-1.jpg">
+            <div class="thumbs">
+                <img src="images/mercedes-s-class-1.jpg">
+                <img src="images/mercedes-s-class-2.jpg">
+                <img src="images/mercedes-s-class-3.jpg">
+            </div>
+            <h2>Mercedes-Benz S-Class</h2>
+            <p>Luxury Sedan | 3 Passengers</p>
+            <h3>₹3,200 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="mercedes-s-class">Book Now</a>
+        </div>
+        <div class="car" data-cat="sedan">
+            <img class="main" src="images/bmw-7-series-1.jpg">
+            <div class="thumbs">
+                <img src="images/bmw-7-series-1.jpg">
+                <img src="images/bmw-7-series-2.jpg">
+                <img src="images/bmw-7-series-3.jpg">
+            </div>
+            <h2>BMW 7 Series</h2>
+            <p>Luxury Sedan | 3 Passengers</p>
+            <h3>₹3,000 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="bmw-7-series">Book Now</a>
+        </div>
+        <div class="car" data-cat="suv">
+            <img class="main" src="images/range-rover-1.jpg">
+            <div class="thumbs">
+                <img src="images/range-rover-1.jpg">
+                <img src="images/range-rover-2.jpg">
+                <img src="images/range-rover-3.jpg">
+            </div>
+            <h2>Range Rover Autobiography</h2>
+            <p>Premium SUV | 6 Passengers</p>
+            <h3>₹3,800 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="range-rover">Book Now</a>
+        </div>
+        <div class="car" data-cat="suv">
+            <img class="main" src="images/land-cruiser-1.jpg">
+            <div class="thumbs">
+                <img src="images/land-cruiser-1.jpg">
+                <img src="images/land-cruiser-2.jpg">
+                <img src="images/land-cruiser-3.jpg">
+            </div>
+            <h2>Toyota Land Cruiser</h2>
+            <p>Premium SUV | 6 Passengers</p>
+            <h3>₹3,400 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="land-cruiser">Book Now</a>
+        </div>
+        <div class="car" data-cat="limo">
+            <img class="main" src="images/lincoln-limousine-1.jpg">
+            <div class="thumbs">
+                <img src="images/lincoln-limousine-1.jpg">
+                <img src="images/lincoln-limousine-2.jpg">
+                <img src="images/lincoln-limousine-3.jpg">
+            </div>
+            <h2>Lincoln Stretch Limousine</h2>
+            <p>Stretch Limousine | 10 Passengers</p>
+            <h3>₹6,500 / hour</h3>
+            <a href="#booking" class="btn choose" data-car="lincoln-limousine">Book Now</a>
+        </div>
+    </div>
+</section>
+<section id="booking">
+    <h1>Plan Your Booking</h1>
+    <p>Select your package, car and additional decoration.</p>
+    <div class="booking">
+        <div class="choices">
+            <h2>1. Select Package</h2>
+            <label><input type="radio" name="package" value="4" checked> 4-Hour Wedding Entry</label>
+            <label><input type="radio" name="package" value="8"> 8-Hour Full Day Event</label>
+            <label><input type="radio" name="package" value="2"> 2-Hour Airport Transfer</label>
+            <h2>2. Choose Your Car</h2>
+            <select id="car">
+                <option value="silver-wraith" data-rate="4500">Rolls-Royce Silver Wraith</option>
+                <option value="ambassador-classic" data-rate="2800">Ambassador Classic</option>
+                <option value="buick-roadmaster" data-rate="3900">Buick Roadmaster</option>
+                <option value="mercedes-s-class" data-rate="3200">Mercedes S-Class</option>
+                <option value="bmw-7-series" data-rate="3000">BMW 7 Series</option>
+                <option value="range-rover" data-rate="3800">Range Rover</option>
+                <option value="land-cruiser" data-rate="3400">Toyota Land Cruiser</option>
+                <option value="lincoln-limousine" data-rate="6500">Lincoln Limousine</option>
+            </select>
+            <h2>3. Decoration</h2>
+            <label><input type="checkbox" id="ribbon"> Flower Decoration (+₹3,500)</label>
+        </div>
+        <div class="summary">
+            <h2>Your Booking Summary</h2>
+            <p>Car: <span id="s-car"></span></p>
+            <p>Package: <span id="s-pack"></span></p>
+            <p>Hours: <span id="s-hours"></span></p>
+            <p>Decoration: <span id="s-ribbon"></span></p>
+            <hr>
+            <h2>Total: ₹<span id="total"></span></h2>
+            <button class="btn" onclick="requestBooking()">Request Booking</button>
+        </div>
+    </div>
+</section>
+<section id="policies">
+    <h1>Our Policies</h1>
+    <div class="grid">
+        <div>
+            <h2>Chauffeur</h2>
+            <p>Every booking includes a trained uniformed chauffeur.</p>
+        </div>
+        <div>
+            <h2>Fuel</h2>
+            <p>Modern cars include fuel. Vintage cars must be returned with a full tank.</p>
+        </div>
+        <div>
+            <h2>Cancellation</h2>
+            <p>Free cancellation up to 7 days before the event.</p>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>Regal Rides | Jalandhar, Punjab</p>
+    <p>bookings@cse326.proj</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
